@@ -1,0 +1,12 @@
+*.o
+*.d
+*.asm
+*.sym
+*.pyc
+__pycache__/
+fs.img
+.gdbinit
+scheduler/kernel/kernel
+scheduler/mkfs/mkfs
+scheduler/user/_*
+scheduler/user/usys.S
